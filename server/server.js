@@ -30,6 +30,8 @@ const server = new Server({
 	database: options.database,
 	Game,
 	router,
+	// Its lobby watches nothing (client/Hub.js), so its rooms have no screen to watch them from
+	watch: false,
 });
 
 export default server;
