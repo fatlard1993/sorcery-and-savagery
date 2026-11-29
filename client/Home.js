@@ -6,9 +6,7 @@ import { href, paths } from './paths.js';
 export default class Home extends styled(
 	View,
 	({ colors, space }) => `
-		& > .variant-bar > .heading {
-			color: ${gold(colors)};
-		}
+		--vbc-heading-color: ${gold(colors)};
 
 		& .splash {
 			display: flex;

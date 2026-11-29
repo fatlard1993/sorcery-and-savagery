@@ -9,9 +9,7 @@ const BASE_CLASSES = ['worker', 'warrior', 'archer', 'mage', 'healer'];
 export default class StartingGroup extends styled(
 	View,
 	({ colors, fontSize, space }) => `
-		& > .variant-bar > .heading {
-			color: ${gold(colors)};
-		}
+		--vbc-heading-color: ${gold(colors)};
 
 		& .party {
 			display: flex;

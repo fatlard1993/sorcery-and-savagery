@@ -12,7 +12,5 @@ export const gold = colors => colors.light(colors.yellow);
  * @returns {string} The styles
  */
 export const goldHeading = ({ colors }) => `
-	& > .variant-bar > .heading {
-		color: ${gold(colors)};
-	}
+	--vbc-heading-color: ${gold(colors)};
 `;
