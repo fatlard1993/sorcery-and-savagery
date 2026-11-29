@@ -1,4 +1,4 @@
-import { simpleId } from '@fatlard1993/web-game-framework/utils';
+import { simpleId } from '@vanilla-bean/web-game-framework/utils';
 import { randInt } from '@vanilla-bean/components/utils';
 import { WORLD_CONFIG, RESOURCE_TYPES } from '../constants/index.js';
 import { DEFAULT_LEVEL } from '../constants/levelConfigs.js';

@@ -1,5 +1,5 @@
 import { throttle } from '@vanilla-bean/components';
-import { act } from '@fatlard1993/web-game-framework/client';
+import { act } from '@vanilla-bean/web-game-framework/client';
 import { pxToGridPosition, gridToPxPosition, findPath } from '../../../utils/index.js';
 import gameContext from '../../shared/gameContext.js';
 import RadialMenu from '../RadialMenu.js';

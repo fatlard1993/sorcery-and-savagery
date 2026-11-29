@@ -1,4 +1,4 @@
-import { createClientEventRouter } from '@fatlard1993/web-game-framework/client';
+import { createClientEventRouter } from '@vanilla-bean/web-game-framework/client';
 import gameContext from '../../shared/gameContext.js';
 import units from './units.js';
 import buildings from './buildings.js';

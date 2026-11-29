@@ -8,7 +8,11 @@ const acted = [];
 let players = [{ id: 'p2', choosingParty: true }];
 let answer = { ok: true };
 
-mock.module('@fatlard1993/web-game-framework/client', () => ({
+// Everything else the framework's client has stays as it is: its own views import more of it than this test fakes
+const client = { ...(await import('@vanilla-bean/web-game-framework/client')) };
+
+mock.module('@vanilla-bean/web-game-framework/client', () => ({
+	...client,
 	enterGame: async (gameId, { notMember }) => {
 		entered.push(gameId);
 

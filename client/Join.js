@@ -1,5 +1,5 @@
 import { styled } from '@vanilla-bean/components';
-import { Join as BaseJoin } from '@fatlard1993/web-game-framework/ui/GameRoom';
+import { Join as BaseJoin } from '@vanilla-bean/web-game-framework/ui/GameRoom';
 
 import { fantasyName } from './shared/names.js';
 import { goldHeading } from './shared/ui.js';

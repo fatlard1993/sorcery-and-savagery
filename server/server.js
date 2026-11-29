@@ -3,7 +3,7 @@ import { join } from 'path';
 
 import Argi from 'argi-cli';
 
-import { Server } from '@fatlard1993/web-game-framework';
+import { Server } from '@vanilla-bean/web-game-framework';
 
 import router from './router/index.js';
 import Game from './Game.js';

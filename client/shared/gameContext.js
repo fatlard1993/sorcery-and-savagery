@@ -1,4 +1,4 @@
-import gameContext from '@fatlard1993/web-game-framework/client/gameContext';
+import gameContext from '@vanilla-bean/web-game-framework/client/gameContext';
 
 // The framework context provides gameId, playerId, and players (with currentPlayer);
 // extend it with this game's state

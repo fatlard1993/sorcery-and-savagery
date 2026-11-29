@@ -1,4 +1,4 @@
-import { Game as BaseGame, refuse, simpleId } from '@fatlard1993/web-game-framework';
+import { Game as BaseGame, refuse, simpleId } from '@vanilla-bean/web-game-framework';
 import {
 	UNITS,
 	BUILDINGS,

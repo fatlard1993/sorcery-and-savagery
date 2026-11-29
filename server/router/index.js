@@ -1,4 +1,4 @@
-import { basicGameRoutes } from '@fatlard1993/web-game-framework/core';
+import { basicGameRoutes } from '@vanilla-bean/web-game-framework/core';
 
 import staticRouter from './static.js';
 

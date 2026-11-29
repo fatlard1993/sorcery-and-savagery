@@ -1,5 +1,5 @@
 import { Link, styled } from '@vanilla-bean/components';
-import { Hub as BaseHub } from '@fatlard1993/web-game-framework/ui/GameRoom';
+import { Hub as BaseHub } from '@vanilla-bean/web-game-framework/ui/GameRoom';
 
 import { goldHeading } from './shared/ui.js';
 import { href, paths } from './paths.js';

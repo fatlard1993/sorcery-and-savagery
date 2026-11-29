@@ -1,5 +1,5 @@
 import { styled, Button, Card, Content, Elem, Notify, Toolbar, View } from '@vanilla-bean/components';
-import { act, enterGame } from '@fatlard1993/web-game-framework/client';
+import { act, enterGame } from '@vanilla-bean/web-game-framework/client';
 import { STARTING_PARTY_SIZE, UNITS } from '../constants/index.js';
 import { gold } from './shared/ui.js';
 import { href, paths } from './paths.js';
