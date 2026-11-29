@@ -375,3 +375,14 @@ describe('actions: a player acts as themselves, and what is malformed is refused
 		expect(adaSees[ada.id].online).toBe(true);
 	});
 });
+
+describe('a page coming back', () => {
+	test('its first view carries the map, units and buildings whole; later ones only the players', () => {
+		const game = newGame();
+		const { id } = game.addPlayer('Ada');
+
+		expect(game.viewFor(id, { first: true })).toMatchObject({ world: game.world, units: [], buildings: [] });
+		expect(game.viewFor(id).world).toBeUndefined();
+		game.dispose();
+	});
+});

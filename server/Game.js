@@ -1168,12 +1168,16 @@ export default class Game extends BaseGame {
 	}
 
 	// What each page is sent as the game changes (publish): the players, with each player's own resources and party on
-	// their page alone. Units, buildings and the map arrive as they change (broadcast), on the game the page fetched.
-	viewFor(playerId) {
+	// their page alone. Units, buildings and the map arrive as they change (broadcast); the first view a page gets (as it
+	// opens, or comes back after a lost connection) carries them whole, so a broadcast missed while away isn't lost.
+	viewFor(playerId, { first = false } = {}) {
+		const { world, units, buildings, resources } = first ? this.toClient() : {};
+
 		return {
 			players: [...this.players.values()].map(player =>
 				player.id === playerId ? { ...player, online: this.online.has(player.id) } : this.publicPlayer(player),
 			),
+			...(first && { world, units, buildings, resources }),
 		};
 	}
 
