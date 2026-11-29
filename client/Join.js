@@ -2,6 +2,8 @@ import { styled } from '@vanilla-bean/components';
 import { Join as BaseJoin } from '@vanilla-bean/web-game-framework/ui/GameRoom';
 
 import { fantasyName } from './shared/names.js';
+import { lastName } from '@vanilla-bean/web-game-framework/client';
+
 import { goldHeading } from './shared/ui.js';
 import { href, paths } from './paths.js';
 
@@ -10,7 +12,7 @@ export default class Join extends styled(BaseJoin, goldHeading) {
 	constructor(options, ...children) {
 		super(
 			{
-				formData: { name: localStorage.getItem('lastName') || fantasyName() },
+				formData: { name: lastName() || fantasyName() },
 				formInputs: [{ key: 'name', label: 'Your Name', validate: value => (/\S/.test(value) ? null : 'Required') }],
 				playUrl: href(paths.party, { gameId: options.gameId }),
 				...options,

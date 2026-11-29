@@ -1,5 +1,5 @@
-import { styled, Button, Card, Content, Elem, Notify, Toolbar, View } from '@vanilla-bean/components';
-import { act, enterGame } from '@vanilla-bean/web-game-framework/client';
+import { styled, Button, Card, Content, Elem, Toolbar, View } from '@vanilla-bean/components';
+import { act, enterGame, seatOf } from '@vanilla-bean/web-game-framework/client';
 import { STARTING_PARTY_SIZE, UNITS } from '../constants/index.js';
 import { gold } from './shared/ui.js';
 import { href, paths } from './paths.js';
@@ -90,7 +90,7 @@ export default class StartingGroup extends styled(
 	}
 
 	build() {
-		this.playerId = localStorage.getItem(this.options.gameId);
+		this.playerId = seatOf(this.options.gameId);
 
 		new Toolbar({ appendTo: this, variant: 'bar', heading: 'Choose Your Starting Party' });
 
@@ -137,11 +137,8 @@ export default class StartingGroup extends styled(
 		}
 
 		const { game, leave } = await enterGame(gameId, {
+			home: href(paths.hub),
 			notMember: () => (window.location.href = href(paths.join, { gameId })),
-			gone: () => {
-				new Notify({ intent: 'danger', content: 'That game is gone' });
-				window.location.href = href(paths.hub);
-			},
 		});
 
 		if (!game) return;
