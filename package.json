@@ -55,7 +55,9 @@
 	},
 	"webGame": {
 		"title": "Sorcery & Savagery",
-		"entry": "server.js",
-		"portVia": "env"
+		"entry": "server/index.js",
+		"portVia": "flag",
+		"port": 3040,
+		"database": "~/.sorcery-and-savagery.json"
 	}
 }
