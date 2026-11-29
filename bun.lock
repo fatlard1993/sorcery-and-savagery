@@ -6,7 +6,7 @@
       "name": "sorcery-and-savagery",
       "dependencies": {
         "@vanilla-bean/components": "^7.10.0",
-        "@vanilla-bean/web-game-framework": "^0.2.2",
+        "@vanilla-bean/web-game-framework": "^0.2.5",
         "argi-cli": "^1.0.0",
         "phaser": "^3.90.0",
       },
@@ -16,6 +16,7 @@
         "@happy-dom/global-registrator": "^21.0.4",
         "@testing-library/dom": "^10.4.2",
         "@testing-library/jest-dom": "^7.0.1",
+        "@testing-library/user-event": "^14.6.13",
         "bun-types": "^1.4.4",
         "eslint": "^10.15.0",
         "eslint-plugin-compat": "^7.0.2",
@@ -105,6 +106,8 @@
 
     "@testing-library/jest-dom": ["@testing-library/jest-dom@7.0.1", "", { "dependencies": { "@adobe/css-tools": "^4.4.0", "aria-query": "^5.0.0", "css.escape": "^1.5.1", "dom-accessibility-api": "^0.6.3", "picocolors": "^1.1.1", "redent": "^3.0.0" }, "peerDependencies": { "@testing-library/dom": ">=10 <11", "vitest": ">= 0.32" }, "optionalPeers": ["vitest"] }, "sha512-oMDTC3oA+6CXSO2JZnvOI7CA6oVub6kij5ggk9ohwye5slmkwxYDXcPOVxgMw/RQlticjtO0C1RZkR97HgrWMw=="],
 
+    "@testing-library/user-event": ["@testing-library/user-event@14.6.13", "", { "peerDependencies": { "@testing-library/dom": ">=7.21.4" } }, "sha512-2LVZGptuB5un1Cu/u31o9adkCwbsUTMp4B4p04xupI7uobvTIpgKidSdShqZiReo/mQmvR9xjgdgTgge4oAbYA=="],
+
     "@types/aria-query": ["@types/aria-query@5.0.4", "", {}, "sha512-rfT93uj5s0PRL7EzccGMs3brplhcrghnDoV26NqKhCAS1hVo+WdNsPvE/yb6ilfr5hi2MEk6d5EWJTKdxg8jVw=="],
 
     "@types/esrecurse": ["@types/esrecurse@4.3.1", "", {}, "sha512-xJBAbDifo5hpffDBuHl0Y8ywswbiAp/Wi7Y/GtAgSlZyIABppyurxVueOPE8LUQOxdlgi6Zqce7uoEpqNTeiUw=="],
@@ -141,7 +144,7 @@
 
     "@vanilla-bean/oxject": ["@vanilla-bean/oxject@1.0.0", "", {}, "sha512-/VusT7+8r61Q8Q6cN0HWGhkpdTr1q0hYu/i9U8glU3nw2fp9CCb071f46nlI/DOsq/BAI1gXEdD8JvS49HS+mg=="],
 
-    "@vanilla-bean/web-game-framework": ["@vanilla-bean/web-game-framework@0.2.2", "", { "dependencies": { "lowdb": "^7.0.1", "nanoid": "^6.0.2", "qrcode": "^1.5.4" }, "peerDependencies": { "@vanilla-bean/components": "^7.10.0" }, "bin": { "new-game": "bin/new-game.js", "rename-game": "bin/rename-game.js", "upgrade-game": "bin/upgrade-game.js" } }, "sha512-dBbCsPteQ3R/213i4PrT/DdtUd7ZKnQ+itGl9RtzgjfiXSzEjOVQLMhJ/64X/zMn14SNDmTyWv/LbeQDx/4P8g=="],
+    "@vanilla-bean/web-game-framework": ["@vanilla-bean/web-game-framework@0.2.5", "", { "dependencies": { "lowdb": "^7.0.1", "nanoid": "^6.0.2", "qrcode": "^1.5.4" }, "peerDependencies": { "@vanilla-bean/components": "^7.10.0" }, "bin": { "new-game": "bin/new-game.js", "rename-game": "bin/rename-game.js", "upgrade-game": "bin/upgrade-game.js" } }, "sha512-Rhpmu24w5rFUcuKvtTzPbIN2NrUOdd4j3Dte8oZSyvpz6OMoaiwMBrb24cgKQklDWUii/gh+ba8NcrQDRiT7Zw=="],
 
     "acorn": ["acorn@8.19.0", "", { "bin": { "acorn": "bin/acorn" } }, "sha512-oJlA3XiRm7Cyk6qFD2Jn8ak9B7jSy0qy00ADO3+8dpT0LSjFihQYv4C02LFCSYJV3Q37xYwwRy5m+IpIiUzqWw=="],
 
